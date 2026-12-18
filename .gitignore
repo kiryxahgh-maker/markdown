@@ -1,0 +1,16 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm
+.idea/
+*.iml
+
+# Временные файлы
+*.tmp
+*.log
